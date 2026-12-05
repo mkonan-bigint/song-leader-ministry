@@ -66,6 +66,12 @@ def parse(text):
             continue
         if re.match(r"^\s*Statut\s*:", clean(line)):
             continue
+        m = re.match(r"^\*?\s*Titre\s+([^:*]+?)\s*:\s*(.+?)\s*\*?$", clean(line))
+        if m and lang is None:
+            name = m.group(1).strip()
+            key = LANGS.get(name.lower(), name[:1].upper() + name[1:])
+            cur.setdefault("titles", {})[key] = m.group(2).strip()
+            continue
         m = re.match(r"^\*\*([^*\\]+?)\*\*\s*\\?\s*$", line.strip().replace("****", ""))
         if m:
             flush()

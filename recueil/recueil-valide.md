@@ -1,12 +1,14 @@
 # Recueil validé – Song Leader Ministry
 
-Nov 28, 2026 · @Michael
+Dec 5, 2026 · @Michael
 
 Cantiques au statut « Validé » dans le recueil de travail, classés par ordre alphabétique. Chaque cantique garde son ID (feuille Base de chants) pour faire le lien avec l'application.
 
 ## À Celui qui est sur le Trône
 
 ID : C0001
+
+*Titre English : To Him who sits on the Throne and unto the Lamb*
 
 **Français**\
 À Celui qui est sur le Trône et à l’Agneau (3x)\
@@ -19,6 +21,8 @@ Be blessings and glory and honour and power for ever (3x)
 ## À Dieu soit la gloire
 
 ID : C0003
+
+*Titre English : To God be the glory*
 
 **Français**\
 À Dieu soit la Gloire (3x)\
@@ -68,6 +72,8 @@ For the things He has done.
 
 ID : C0020
 
+*Titre Français : Tout l'honneur, la gloire, la puissance à Toi*
+
 **Français**\
 Tout l'honneur, la gloire, la puissance à Toi (3x)\
 Père éternel, nous T'adorons\
@@ -85,6 +91,10 @@ For fire (3x)
 ## All Over the World
 
 ID : C0021
+
+*Titre Français : Partout dans le monde*
+
+*Titre Espagnol : Por todo lugar*
 
 **Français**\
 Partout dans le monde\
@@ -146,6 +156,8 @@ Mientras el mundo llega a su fin
 
 ID : C0023
 
+*Titre English : Hallelujah, Thine the glory*
+
 **Français**\
 Refrain\
 Alléluia, à Toi la gloire\
@@ -197,6 +209,8 @@ Refrain
 
 ID : C0011
 
+*Titre English : Hallelujah, Hallelujah*
+
 **Français**\
 Alléluia, alléluia (4x)\
 Jésus mourut pour mon salut (4x)\
@@ -213,6 +227,8 @@ Thank you Jesus, Thank you Jesus (4x)
 
 ID : C0026
 
+*Titre English : Hallelujah Hosanna*
+
 **Français**\
 Il n'a pas laissé Satan vaincre (3x), Hosanna\
 Alléluia Hosanna (4x)
@@ -225,6 +241,8 @@ Hallelujah Hosanna (4x)
 
 ID : C0032
 
+*Titre English : Let's my heart sing song to You*
+
 **Français**\
 Alléluia (2x)\
 Que mon cœur te chante ainsi
@@ -236,6 +254,8 @@ Let's my heart sing song to You
 ## Au-delà du pont
 
 ID : C0049
+
+*Titre English : Across the bridge there's no more sorrow*
 
 **Français**\
 Au-delà du pont, il n'y a plus de tristesse\
@@ -253,6 +273,8 @@ I will never be unhappy again
 
 ID : C0050
 
+*Titre English : Deep deep very deep*
+
 **Français**\
 Au fond de mon cœur\
 Tout au fond de mon cœur\
@@ -267,6 +289,8 @@ The love of God is very deep in my heart
 
 ID : C0051
 
+*Titre English : In Jesus name*
+
 **Français**\
 Au nom de Jésus, Au nom de Jésus\
 Nous chassons tous les démons\
@@ -280,6 +304,8 @@ In Jesus name
 ## Béni soit le nom
 
 ID : C0063
+
+*Titre English : Blessed be the Name*
 
 **Français**\
 Béni soit le Nom (2x)\
@@ -305,6 +331,8 @@ Jesus is the Name...
 
 ID : C0064
 
+*Titre English : Blessed be the Name of the Lord*
+
 **Français**\
 { Béni soit le Nom du Seigneur (3x)\
 Le très-haut } (2x)
@@ -323,6 +351,8 @@ The righteous ran into, and they are saved } (2x)
 
 ID : C0070
 
+*Titre English : Bless the Lord o my soul*
+
 **Français**\
 Bénis Dieu oh mon âme, ooo mon âme\
 Bénis Melchisédek\
@@ -338,6 +368,8 @@ Worship His holy name
 ## Bénis Dieu oh mon âme (2)
 
 ID : C0075
+
+*Titre English : Bless the Lord, O my soul*
 
 **Français**\
 { Bénis Dieu oh mon âme,\
@@ -372,6 +404,8 @@ Lui qui fît le ciel et la terre
 ## Bientôt, très bientôt
 
 ID : C0074
+
+*Titre English : Soon and very soon*
 
 **Français**\
 { Bientôt, très bientôt\
@@ -414,6 +448,10 @@ Through the blood that was shed
 
 ID : C0099
 
+*Titre English : It's the life behind the name*
+
+*Titre Espagnol : Es la vida tras el nombre*
+
 **Français**\
 C'est la vie derrière le Nom\
 Qui fait trembler les démons\
@@ -448,6 +486,8 @@ La vida que en su nombre está
 
 ID : C0103
 
+*Titre English : He's the Saviour of my soul*
+
 **Français**\
 C'est le Sauveur de mon âme\
 Mon Jésus, mon Jésus\
@@ -465,6 +505,8 @@ He's the Saviour of my soul (2x)
 ## C'est le temps de la moisson
 
 ID : C0104
+
+*Titre English : It's manifesting time*
 
 **Français**\
 C'est le temps de la moisson\
@@ -520,6 +562,10 @@ Et pour l'éternité
 
 ID : C0111
 
+*Titre English : It's grace to serve the Lord*
+
+*Titre Afrikaans : Dit is 'n genade om die Here te dien*
+
 **Français**\
 C'est une grâce, c'est une grâce de servir Dieu\
 C'est une grâce (2x), c'est une grâce de servir Dieu
@@ -535,6 +581,8 @@ It's grace (2x), it's grace to serve the Lord
 ## Cache-moi sous le Roc
 
 ID : C0120
+
+*Titre English : I am under the rock*
 
 **Français**\
 Cache-moi sous le roc\
@@ -644,6 +692,8 @@ Je ne crains rien, toujours triomphant
 
 ID : C0142
 
+*Titre English : This joy that I have*
+
 **Français**\
 { Cette joie que j'ai\
 Le monde ne me l'as pas donnée } (3x)\
@@ -666,6 +716,8 @@ The Holy Ghost that I have…
 
 ID : C0145
 
+*Titre English : They that wait upon the Lord*
+
 **Français**\
 Ceux qui s'attendent au Seigneur\
 Renouvelleront leur force\
@@ -685,6 +737,8 @@ Teach me Lord, teach me Lord, to wait
 ## Chante Alléluia
 
 ID : C0146
+
+*Titre English : Sing Hallelujah to the Lord*
 
 **Français**\
 Chante alléluia au Seigneur (2x)\
@@ -706,6 +760,10 @@ Jesus is coming back for His bride…
 
 ID : C0151
 
+*Titre English : We say amen, amen, amen*
+
+*Titre Zoulou : Sethi amen, amen, amen*
+
 **Français**\
 Chantons amen, amen, amen (3x)\
 Chantons amen
@@ -721,6 +779,8 @@ We say amen
 ## Cherchez d'abord le royaume de Dieu
 
 ID : C0158
+
+*Titre English : Seek ye first the kingdom of God*
 
 **Français**\
 1\. Cherchez d'abord le royaume de Dieu\
@@ -778,6 +838,8 @@ Hallelu, Hallelujah!
 
 ID : C0162
 
+*Titre English : Real, real, Christ is so real to me*
+
 **Français**\
 Christ est réel, Il est réel pour moi\
 Je l'aime, Il me donne la victoire\
@@ -797,6 +859,8 @@ He is so real to me
 ## Combien Dieu est grand
 
 ID : C0168
+
+*Titre English : How great is our God*
 
 **Français**\
 Le Roi dans Sa beauté,\
@@ -844,6 +908,8 @@ How great is our God
 
 ID : C0169
 
+*Titre English : How excellent is Your Name*
+
 **Français**\
 Seigneur Jésus, Combien excellent est Ton Nom (2x)\
 Excellent, excellent, excellent est Ton Nom
@@ -855,6 +921,8 @@ Excellent, excellent, excellent is Your Name
 ## Come and go with me
 
 ID : C0173
+
+*Titre Français : Venez avec moi*
 
 **Français**\
 Venez avec moi\
@@ -906,6 +974,8 @@ Come in thy own gentle way
 
 ID : C0185
 
+*Titre English : Communion, sweet communion*
+
 **Français**\
 Communion, douce communion\
 Communier avec Toi (Seigneur)\
@@ -924,6 +994,8 @@ Lord we long to commune with You
 
 ID : C0187
 
+*Titre English : Lead me, Lord, I will follow*
+
 **Français**\
 Conduis-moi, et je suivrai\
 Conduis-moi, et j’irai\
@@ -939,6 +1011,8 @@ Lead me, Lord, I will go
 ## Crée en moi un cœur pur
 
 ID : C0194
+
+*Titre English : Create in me a clean heart Oh Lord*
 
 **Français**\
 Crée en moi un cœur pur Oh Sauveur\
@@ -966,6 +1040,8 @@ And renew a right spirit within me
 
 ID : C0197
 
+*Titre English : Only believe*
+
 **Français**\
 { Crois seulement, Crois seulement\
 Toutes choses sont possibles\
@@ -985,9 +1061,57 @@ Now, I believe…\
 Jesus is here…\
 God is moving…
 
+## Crucifié, seul, abandonné
+
+ID : C0198
+
+*Titre Anglais : Above all*
+
+**Français**\
+1\. Au-dessus des puissances, au-dessus des rois\
+Au-dessus de la nature et de la création\
+Au-dessus de tous les plans des hommes sages\
+Bien avant le monde, tu existais
+
+Refrain\
+Crucifié, seul, abandonné\
+Tu as souffert, méprisé, rejeté\
+Tel une rose foulée par nos pieds\
+Tu m'as sauvé, tu m'as aimé\
+Par-dessus tout
+
+2\. Au-dessus des royaumes, au-dessus des trônes\
+Au-dessus des merveilles que ce monde a connues\
+Par-dessus tous les trésors de la terre\
+Rien ne peut mesurer ta valeur
+
+Refrain
+
+**English**\
+1\. Above all powers, above all kings\
+Above all nature and all created things\
+Above all wisdom and all the ways of man\
+You were here before the world began
+
+Refrain\
+Crucified, and laid behind a stone\
+You lived to die rejected and alone\
+Like a rose trampled on the ground\
+You took the fall and thought of me\
+Above all
+
+2\. Above all kingdoms, above all thrones\
+Above all wonders the world has ever known\
+Above all wealth and treasures of the earth\
+There's no way to measure what you're worth
+
+Refrain
+
 ## Dans cette cité où l'Agneau est la lumière
 
 ID : C0202
+
+*Titre English : In that city where the Lamb is the light*
 
 **Français**\
 Il y a un pays au delà des étoiles\
@@ -1017,6 +1141,10 @@ I'm going where the Lamb is the light
 ## Dans de tels moments
 
 ID : C0268
+
+*Titre English : In moments like these*
+
+*Titre Espagnol : En momentos así*
 
 **Français**\
 Dans de tels moments, j'élève ma voix\
@@ -1062,6 +1190,8 @@ Te amo
 
 ID : C0209
 
+*Titre English : In the presence of Jehovah*
+
 **Français**\
 Dans la présence de Jéhovah\
 Dieu Tout Puissant, Prince de Paix\
@@ -1078,6 +1208,8 @@ In the presence of the king
 ## Dans le Nom de Jésus
 
 ID : C0211
+
+*Titre English : In the name of Jesus*
 
 **Français**\
 Dans le Nom de Jésus (2x)\
@@ -1105,6 +1237,8 @@ We have the victory
 
 ID : C0214
 
+*Titre English : In my life, Lord*
+
 **Français**\
 Dans ma vie, Père\
 Sois glorifié (2x)
@@ -1122,6 +1256,8 @@ In your word…
 ## Dans peu de temps, le matin viendra
 
 ID : C0206
+
+*Titre English : By and by, when the morning comes*
 
 **Français**\
 Nous avons tant d'épreuves\
@@ -1156,6 +1292,8 @@ We will understand it better by and by
 ## Dans Ta présence
 
 ID : C0215
+
+*Titre English : In Your presence*
 
 **Français**\
 J’aime me cacher\
@@ -1197,6 +1335,8 @@ In Your presence O God
 
 ID : C0224
 
+*Titre English : Swing low, sweet chariot*
+
 **Français**\
 1\. Je regarde au loin, au-delà du Jourdain\
 Venant m'amener à la maison\
@@ -1224,6 +1364,8 @@ Coming for to carry me home
 ## Déverse Ton Esprit
 
 ID : C0225
+
+*Titre English : Pour out Your Spirit on me*
 
 **Français**\
 1\. O Seigneur je T'aime pour toujours\
@@ -1284,6 +1426,8 @@ And (One day) You're returning for a bride
 
 ID : C0234
 
+*Titre English : God is so good*
+
 **Français**\
 Dieu est si bon (3x)\
 Il est bon pour moi
@@ -1302,6 +1446,8 @@ Let's praise His name…
 
 ID : C0235
 
+*Titre English : God's not dead*
+
 **Français**\
 Dieu n'est pas mort, il est vivant (3x)\
 Je le sens dans mes mains\
@@ -1319,6 +1465,8 @@ I feel Him all over me.
 ## Dieu ouvre un chemin
 
 ID : C0238
+
+*Titre English : God will make a way*
 
 **Français**\
 Dieu ouvre un chemin\
@@ -1346,6 +1494,8 @@ He will make a way (2x)
 
 ID : C0241
 
+*Titre English : God can do it again*
+
 **Français**\
 Dieu peut le faire encore\
 Et encore et encore\
@@ -1372,6 +1522,8 @@ God can do it again
 
 ID : C0242
 
+*Titre English : Lord prepare me to be a sanctuary*
+
 **Français**\
 Dieu prépare-moi à être un sanctuaire\
 Pur et saint et en vérité\
@@ -1384,9 +1536,57 @@ Pure and Holy, tried and true\
 With thanksgiving\
 I'll be a living sanctuary Lord for You
 
+## Dieu tout-puissant
+
+ID : C0220
+
+*Titre Anglais : How great Thou art*
+
+**Français**\
+Dieu tout-puissant, quand mon cœur considère\
+Tout l'univers créé par ton pouvoir\
+Le ciel d'azur, les éclairs, le tonnerre\
+Le clair matin ou les ombres du soir
+
+{ De tout mon cœur alors s'élève un chant\
+Dieu tout-puissant que Tu es grand } (2x)
+
+Quand par les bois, ou la forêt profonde\
+J'erre et j'entends tous les oiseaux chanter\
+Quand sur les monts, la source avec son onde\
+Livre au zéphyr, son chant doux et léger
+
+{ Mon cœur heureux s'écrie à chaque instant\
+Ô Dieu d'amour que Tu es grand } (2x)
+
+Et quand je songe, ô sublime mystère\
+Qu'un Dieu si grand a pu penser à moi\
+Que Son cher Fils est devenu mon frère\
+Et que je suis l'héritier du grand Roi
+
+{ Alors mon cœur redit la nuit le jour\
+Que Tu es bon, ô Dieu d'amour } (2x)
+
+Quand mon Sauveur éclatant de lumière\
+Se lèvera de Son trône éternel\
+Et que laissant les douleurs de la terre\
+Je pourrai voir les splendeurs de Son ciel
+
+{ Je redirai dans son divin séjour\
+Rien n'est plus grand que Ton Amour } (2x)
+
+**English**\
+Refrain\
+Then sings my soul, my Saviour God to Thee\
+How great Thou art (2x)\
+Then sings my soul, my Saviour God to Thee\
+How great Thou art (2x)
+
 ## Donnez-moi l'ancien Évangile
 
 ID : C0249
+
+*Titre English : Give me that old time religion*
 
 **Français**\
 1\. C'est encore l’ancien Saint-Esprit\
@@ -1438,6 +1638,8 @@ Oooo sweet home, Jerusalem is my home
 
 ID : C0258
 
+*Titre English : El Ela Elohim, Lord we love to worship You*
+
 **Français**\
 Père, nous venons pour T'adorer\
 Peu importe les circonstances\
@@ -1459,6 +1661,8 @@ El Ela Elohim, Lord we love to worship You (2x)
 ## Emmène-moi dans le Saint lieu
 
 ID : C0264
+
+*Titre English : Take me into the Holy of Holies*
 
 **Français**\
 1\. Je veux traverser le parvis\
@@ -1515,6 +1719,8 @@ A capstone of love
 
 ID : C0269
 
+*Titre English : Fire, fire, fire*
+
 **Français**\
 En feu, en feu, en feu\
 Mon âme est en feu (3x)\
@@ -1532,6 +1738,8 @@ My soul (2x), my soul's on fire
 ## En toute chose, donne Lui gloire
 
 ID : C0273
+
+*Titre English : In everything, give thanks, give Him thanks*
 
 **Français**\
 En toute chose, donne Lui toute la gloire\
@@ -1551,6 +1759,8 @@ In everything, give the King of kings all the thanks
 
 ID : C0280
 
+*Titre English : Surround me Oh Lord*
+
 **Français**\
 Entoure-moi Seigneur (3x)\
 Et que Ta présence remplisse ce lieu
@@ -1562,6 +1772,8 @@ And let your presence fill this place
 ## Entre tes mains, j'abandonne
 
 ID : C0282
+
+*Titre English : All to Jesus I surrender*
 
 **Français**\
 1\. Entre Tes mains j'abandonne\
@@ -1599,6 +1811,8 @@ I surrender all
 
 ID : C0286
 
+*Titre English : Send down the rain Lord*
+
 **Français**\
 Envoie la pluie Seigneur (2x)\
 La pluie de l’arrière-saison
@@ -1610,6 +1824,8 @@ Send down the latter rain
 ## Esprit du Dieu vivant
 
 ID : C0291
+
+*Titre English : Spirit of the living God, fall afresh on me*
 
 **Français**\
 Esprit du Dieu vivant règne en moi (2x)\
@@ -1624,6 +1840,8 @@ Spirit of the living God, fall afresh on me
 ## Être comme Jésus
 
 ID : C0300
+
+*Titre English : To be like Jesus*
 
 **Français**\
 Être comme Jésus (2x)\
@@ -1643,6 +1861,8 @@ All I ask is to be like Him
 
 ID : C0301
 
+*Titre English : Make me more like Thee*
+
 **Français**\
 Être comme Toi\
 Jésus, Je veux être comme Toi\
@@ -1659,6 +1879,8 @@ And make me more like Thee
 
 ID : C0308
 
+*Titre Français : Seigneur, fais tomber le feu*
+
 **Français**\
 Seigneur, fais tomber le feu (2x)\
 Fais tomber le feu (2x)\
@@ -1672,6 +1894,8 @@ Let the Pentecost fire fall
 ## Fire fall on me
 
 ID : C0315
+
+*Titre Français : Saint feu, saint feu tombe sur moi*
 
 **Français**\
 Saint feu (3x), saint feu tombe sur moi (2x)\
@@ -1692,6 +1916,8 @@ As in the day of Pentecost, rain on me (2x)
 ## Gloire Gloire Alléluia
 
 ID : C0327
+
+*Titre English : Glory, glory, hallelujah*
 
 **Français**\
 Gloire, gloire, alléluia (3x)\
@@ -1715,6 +1941,8 @@ Praise God, I'm going home
 
 ID : C0344
 
+*Titre English : Grace, grace, God's grace*
+
 **Français**\
 Grâce, grâce, divine grâce\
 Grâce qui nous pardonne\
@@ -1732,6 +1960,8 @@ Grace that is greater than all our sins
 ## Grâce infinie de notre Dieu
 
 ID : C0036
+
+*Titre English : Amazing grace, How sweet the sound*
 
 **Français**\
 1\. Grâce infinie de notre Dieu\
@@ -1767,6 +1997,8 @@ Hallelujah… Amen
 
 ID : C0037
 
+*Titre English : Amazing grace, How sweet the sound*
+
 **Français**\
 Grâce infinie de notre Dieu\
 Qui un jour m'a sauvé\
@@ -1782,6 +2014,8 @@ Was blind but now I see
 ## Hallelujah, Let's Praise the Lord
 
 ID : C0356
+
+*Titre Français : Alléluia, louons le Seigneur*
 
 **Français**\
 Alléluia (3x), louons le Seigneur (2x)\
@@ -1801,6 +2035,8 @@ Satan is falling down…
 
 ID : C0373
 
+*Titre Français : Le Saint-Esprit descend*
+
 **Français**\
 Le Saint-Esprit descend (2x)\
 Il descend maintenant pour nous bénir\
@@ -1819,6 +2055,8 @@ The Spirit of the Lord is coming down
 
 ID : C0374
 
+*Titre Français : Ce que Dieu a fait pour moi*
+
 **Français**\
 Ce que Dieu a fait pour moi\
 Je ne peux l'expliquer (3x)\
@@ -1836,6 +2074,10 @@ He has taken all my sins away
 ## He's the Mighty One of Israel
 
 ID : C0377
+
+*Titre Français : Il est le puissant d'Israël*
+
+*Titre Espagnol : Él es el Poderoso de Israel*
 
 **Français**\
 Il est le puissant d'Israël (2x)\
@@ -1857,6 +2099,8 @@ Al Poderoso de Israel
 
 ID : C0385
 
+*Titre Français : La pluie de guérison descend*
+
 **Français**\
 La pluie de guérison descend (2x)\
 Je n'ai pas peur (2x)
@@ -1868,6 +2112,8 @@ I'm not afraid (2x)
 ## Holy is the Lord
 
 ID : C0391
+
+*Titre Français : Saint est le Seigneur*
 
 **Français**\
 Saint Saint, Saint Saint\
@@ -1884,6 +2130,10 @@ Holy is the Lord
 ## Holy, You are holy
 
 ID : C0392
+
+*Titre Français : Saint Saint, Tu es Saint Saint*
+
+*Titre Espagnol : Santo, Tú eres Santo*
 
 **Français**\
 Saint Saint, Tu es Saint Saint\
@@ -1916,6 +2166,8 @@ Te adoro a Ti
 
 ID : C0396
 
+*Titre English : Hosanna in the highest*
+
 **Français**\
 Hosanna au plus haut des cieux\
 Que notre Roi soit glorifié\
@@ -1937,6 +2189,8 @@ You be lifted higher
 ## Hosanna béni soit le roc
 
 ID : C0397
+
+*Titre English : Hosanna, blessed be the rock*
 
 **Français**\
 Venez glorifier Son nom\
@@ -1975,6 +2229,8 @@ While I am waiting for You
 ## I am so glad
 
 ID : C0413
+
+*Titre Français : Je suis heureux*
 
 **Français**\
 Je suis heureux, Jésus m'a libéré (3x)\
@@ -2036,6 +2292,8 @@ I beseech Thee Lord, show me thy glory
 
 ID : C0415
 
+*Titre Français : Béni sois-tu*
+
 **Français**\
 Béni sois-tu, Béni sois-tu\
 Reçois l'honneur et la louange\
@@ -2069,6 +2327,8 @@ And go with me, with me all the way
 
 ID : C0419
 
+*Titre Français : Je veux m'attendre au Seigneur*
+
 **Français**\
 Je veux m'attendre (3x) au Seigneur\
 Je veux m'attendre (3x) au Seigneur
@@ -2080,6 +2340,8 @@ I don't mind waiting (3x) on the Lord
 ## I enter the Holy of holies
 
 ID : C0420
+
+*Titre Français : J'entre dans le Saint des Saints*
 
 **Français**\
 J'entre dans le Saint des Saints\
@@ -2111,6 +2373,8 @@ Your Name is Holy, Lord
 
 ID : C0423
 
+*Titre Français : Jésus est là, Dans ce lieu*
+
 **Français**\
 Jésus est là (3x), Dans ce lieu\
 Oui mon âme Est enflammée\
@@ -2124,6 +2388,8 @@ I feel Jesus, In this place
 ## I love Him
 
 ID : C0440
+
+*Titre Français : Je L'aime, oui je L'aime*
 
 **Français**\
 Refrain\
@@ -2151,6 +2417,8 @@ On Calvary’s tree
 ## I love Him too much
 
 ID : C0441
+
+*Titre Français : Je L'aime trop*
 
 **Français**\
 Je L'aime trop, pour Le laisser\
@@ -2211,6 +2479,8 @@ He can save, save, save your soul (2x)
 
 ID : C0453
 
+*Titre Français : Je marche en avant de tout mon cœur*
+
 **Français**\
 Je marche en avant de tout mon cœur (2x)\
 Je marche en avant vers cette cité\
@@ -2253,6 +2523,8 @@ And the half has never yet been told
 
 ID : C0492
 
+*Titre English : He's the light of the World*
+
 **Français**\
 Il est la lumière du monde\
 Quand Il fait briller Sa lumière\
@@ -2271,6 +2543,8 @@ Jesus is the light of the World
 
 ID : C0493
 
+*Titre English : He's there all the time*
+
 **Français**\
 Il est là tout le temps (2x)\
 Lorsque tu penses que tes problèmes\
@@ -2287,6 +2561,10 @@ They seem more than you can bear\
 
 ID : C0380
 
+*Titre English : He's wonderful*
+
+*Titre Espagnol : Maravilloso*
+
 **Français**\
 Il est merveilleux, merveilleux (2x)\
 Il est glorieux, glorieux (2x)
@@ -2302,6 +2580,8 @@ Es glorioso, glorioso (2x)
 ## Il est mon bonheur
 
 ID : C0498
+
+*Titre English : For He has made me glad*
 
 **Français**\
 1\. J'ai de la joie dans mon cœur,\
@@ -2346,6 +2626,8 @@ I will rejoice, for He has made me glad
 
 ID : C0500
 
+*Titre English : He's all over me*
+
 **Français**\
 Il est tout autour de moi\
 Il me garde vivant (3x)\
@@ -2376,6 +2658,8 @@ Jesus is keeping me alive
 
 ID : C0507
 
+*Titre English : He brought me out of the miry clay*
+
 **Français**\
 Il m'a sorti du fond du péché\
 Il a mis mes pieds sur un roc parfait\
@@ -2391,6 +2675,8 @@ A song of praise, Hallelujah
 ## Il m'a touché
 
 ID : C0508
+
+*Titre English : He touched me, oh, He touched me*
 
 **Français**\
 Refrain\
@@ -2415,6 +2701,8 @@ He touched me, and made me whole
 
 ID : C0513
 
+*Titre English : There is no one, no one like Jesus*
+
 **Français**\
 Il n'y a personne, personne comme Jésus (2x)\
 Qui donna sa vie pour libérer mon âme\
@@ -2428,6 +2716,8 @@ There is no one, no one like Jesus
 ## Il ne faillit jamais
 
 ID : C0516
+
+*Titre English : He never failed me yet*
 
 **Français**\
 Il ne faillit jamais (2x)\
@@ -2453,6 +2743,8 @@ Jesus Christ never failed me yet
 
 ID : C0519
 
+*Titre English : It's coming this way*
+
 **Français**\
 Il s'amène vers moi (2x)\
 Le réveil des Sept Tonnerres\
@@ -2474,6 +2766,8 @@ Is coming this way
 ## Il viendra te sauver
 
 ID : C0522
+
+*Titre English : He will come and save you*
 
 **Français**\
 1\. Il viendra te sauver (2x)\
@@ -2501,6 +2795,8 @@ He will come and save you
 
 ID : C0527
 
+*Titre English : There is power in the presence of the Lord*
+
 **Français**\
 Il y a espoir dans la présence du Seigneur (2x)\
 Cherchant sa face, Il est là dans ce lieu\
@@ -2522,6 +2818,8 @@ There is healing in the presence of the Lord…
 ## Il y a puissance dans le Nom de Jésus
 
 ID : C0530
+
+*Titre English : There is power in the name of Jesus*
 
 **Français**\
 Il y a puissance dans le Nom de Jésus (3x)\
@@ -2559,6 +2857,8 @@ Break every chain
 
 ID : C0536
 
+*Titre English : There's some feeling in the air*
+
 **Français**\
 Il y a quelque chose dans l'air\
 Une certaine atmosphère\
@@ -2589,6 +2889,8 @@ That Jesus might be glorified
 
 ID : C0537
 
+*Titre English : It's a high way to Heaven*
+
 **Français**
 
 Refrain\
@@ -2618,6 +2920,8 @@ Walking up the King's high way
 
 ID : C0538
 
+*Titre English : There is a fountain filled with blood*
+
 **Français**\
 Il y a une fontaine remplie du Sang\
 Tiré des veines d’Emmanuel\
@@ -2637,6 +2941,8 @@ Lose all their guilty stains
 ## Il y a une rivière
 
 ID : C0539
+
+*Titre English : There is a river*
 
 **Français**\
 Il y a une rivière\
@@ -2658,9 +2964,31 @@ There is a vast supply\
 There is a river\
 That never shall run dry
 
+## It's a new season
+
+ID : C0116
+
+*Titre Français : C'est une nouvelle saison*
+
+**Français**\
+C'est une nouvelle saison\
+C'est un nouveau jour\
+Une onction fraîche descend sur moi\
+Une saison de puissance et d'autorité\
+C'est une nouvelle saison\
+Qui vient pour moi
+
+**English**\
+It's a new season, it's a new day\
+A fresh anointing coming my way\
+A season of power and authority\
+It's a new season coming to me
+
 ## It's coming Hallelujah
 
 ID : C0559
+
+*Titre Français : Elle arrive, alléluia*
 
 **Français**\
 Elle arrive, alléluia\
@@ -2677,6 +3005,8 @@ The ark is coming down the road
 ## J'ai décidé de suivre Jésus
 
 ID : C0565
+
+*Titre English : I have decided to follow Jesus*
 
 **Français**\
 J'ai décidé de suivre Jésus (3x)\
@@ -2701,6 +3031,8 @@ No turning back (2x)
 ## J'ai été racheté
 
 ID : C0568
+
+*Titre English : I've been redeemed by the blood of the lamb*
 
 **Français**\
 1\. J'ai été racheté par le sang de l'Agneau (3x)\
@@ -2760,6 +3092,8 @@ I've been redeemed
 
 ID : C0569
 
+*Titre English : Blessed assurance, Jesus is mine*
+
 **Français**\
 J'ai l'assurance de mon salut\
 Par la présence du Seigneur Jésus\
@@ -2798,6 +3132,8 @@ Mais la victoire m'appartient
 
 ID : C0574
 
+*Titre English : I've got my mind made up to serve the Lord*
+
 **Français**\
 J'ai pris ma décision de servir Dieu (3x)\
 Oui, j'ai pris ma décision
@@ -2809,6 +3145,8 @@ Lord, I've got my mind made up
 ## J'aime la vieille manière
 
 ID : C0590
+
+*Titre English : I love the old-time singing, shouting*
 
 **Français**\
 J'aime la vieille manière de chanter\
@@ -2842,6 +3180,8 @@ There is joy, joy in my soul
 
 ID : C0591
 
+*Titre English : I love to worship*
+
 **Français**\
 J'aime Le louer (3x)\
 Élever Son saint Nom\
@@ -2857,6 +3197,8 @@ Than he that's in the world
 ## Jamais je n'oublierai
 
 ID : C0602
+
+*Titre English : Jesus I will never forget what You’ve done for me*
 
 **Français**\
 1\. Jamais je n’oublierai ce qu’Il fit pour moi\
@@ -2889,6 +3231,8 @@ A song of praise, Hallelujah!
 
 ID : C0330
 
+*Titre English : Glory, Glory hallelujah*
+
 **Français**\
 Je chante gloire, alléluia\
 Depuis qu'Il m'a libéré\
@@ -2909,6 +3253,8 @@ Yes I'm feeling just like shouting…
 ## Je connais le Maître du vent
 
 ID : C0609
+
+*Titre English : I know the master of the wind*
 
 **Français**\
 1\. Ma vie dérive sur une mer agitée\
@@ -2950,6 +3296,8 @@ It may bring me low, but it will never bring me down
 
 ID : C0626
 
+*Titre English : I will praise Him*
+
 **Français**
 
 Refrain\
@@ -2975,6 +3323,8 @@ He has cleansed my heart from sin
 
 ID : C0628
 
+*Titre English : I know my Redeemer lives*
+
 **Français**\
 Je le sais mon Rédempteur vit (2x)\
 Toute la création le proclame\
@@ -2991,6 +3341,8 @@ I know my Redeemer lives
 
 ID : C0633
 
+*Titre English : I will praise the Lord*
+
 **Français**\
 Je louerai mon Dieu (2x)\
 Peu importe ce que sera demain\
@@ -3006,6 +3358,8 @@ I know that I will praise the Lord
 ## Je m'abandonne à Toi
 
 ID : C0635
+
+*Titre English : I give myself away*
 
 **Français**
 
@@ -3061,6 +3415,8 @@ I give myself, I give myself to You
 
 ID : C0637
 
+*Titre English : I'll fly away, O Glory, I'll fly away*
+
 **Français**\
 1\. Un beau matin, quand tout sera fini\
 Je m'envolerai\
@@ -3089,6 +3445,8 @@ I'll fly away
 
 ID : C0644
 
+*Titre English : Silver and gold have I none*
+
 **Français**\
 Je n'ai ni or ni argent\
 Mais ce que j'ai, je te le donne\
@@ -3109,6 +3467,8 @@ But what I have, I give it unto you
 ## Je ne chancelle pas
 
 ID : C0646
+
+*Titre English : I shall not be moved*
 
 **Français**\
 1\. Jésus est mon Sauveur, je ne chancelle pas\
@@ -3146,6 +3506,8 @@ I shall not be moved
 ## Je prête allégeance à l'Agneau
 
 ID : C0651
+
+*Titre English : I pledge allegiance to the Lamb*
 
 **Français**
 
@@ -3192,6 +3554,8 @@ Refrain (2x)
 ## Je sais je vais y arriver
 
 ID : C0655
+
+*Titre English : I know that I can make it*
 
 **Français**\
 1\. Tu n'as pas à t'inquiéter\
@@ -3259,6 +3623,8 @@ Refrain
 
 ID : C0657
 
+*Titre English : I know my Lord is gonna lead me out*
+
 **Français**\
 Je sais mon Dieu va m'enlever (2x)\
 Je vais prier et faire de mon mieux\
@@ -3274,6 +3640,8 @@ Of this pilgrim land
 ## Je sais mon Jésus
 
 ID : C0658
+
+*Titre Espagnol : Yo sé que Cristo, él volverá mañana*
 
 **Espagnol**\
 Yo sé que Cristo, él volverá mañana\
@@ -3291,6 +3659,8 @@ Je sais, Je sais, Je sais, Il reviendra pour moi
 
 ID : C0660
 
+*Titre English : I know the Lord will make a way for me*
+
 **Français**\
 Je sais qu'un jour mes yeux verront Jésus (2x)\
 Si je marche jusqu'au bout\
@@ -3306,6 +3676,8 @@ I know the Lord will make a way for me
 ## Je sais que c'est le Sang
 
 ID : C0661
+
+*Titre English : I know it was the Blood*
 
 **Français**\
 1\. Je sais que c'est le Sang (2x)\
@@ -3354,6 +3726,8 @@ Mon âme T'exalte…
 
 ID : C0667
 
+*Titre English : We shall be changed*
+
 **Français**\
 Je serai changé (2x)\
 De la Foi parfaite jusqu'à la Charité\
@@ -3386,6 +3760,8 @@ Afin de ne pas pécher contre Toi
 
 ID : C0671
 
+*Titre English : I am covered*
+
 **Français**\
 Je suis couvert, couvert, couvert par son sang\
 Et je marche par la foi, et je vis dans l'amour\
@@ -3402,6 +3778,8 @@ For my Jesus has rescued me
 
 ID : C0673
 
+*Titre English : I am delivered*
+
 **Français**\
 Je suis délivré, gloire au Seigneur\
 Je suis délivré par sa Parole\
@@ -3417,6 +3795,8 @@ I am delivered, Praise the Lord
 ## Je suis en route pour Canaan
 
 ID : C0677
+
+*Titre English : I'm on my way to Canaan's land*
 
 **Français**\
 Je suis en route pour Canaan (3x)\
@@ -3437,6 +3817,8 @@ I'm on my way, praise God, I'm on my way
 ## Je suis fort
 
 ID : C0531
+
+*Titre English : There is power*
 
 **Français**\
 1\. Veux-tu briser du péché le pouvoir ?\
@@ -3469,6 +3851,8 @@ In the precious Blood of the Lamb
 ## Je suis marqué
 
 ID : C0685
+
+*Titre English : I am marked*
 
 **Français**
 
@@ -3520,6 +3904,8 @@ Refrain
 
 ID : C0690
 
+*Titre English : I came to glorify His Name*
+
 **Français**\
 Je suis venu pour Le louer\
 Je suis venu pour L'adorer\
@@ -3534,6 +3920,8 @@ I came to glorify His Name
 ## Je T'aime Seigneur
 
 ID : C0697
+
+*Titre English : I love You Lord and I lift my voice*
 
 **Français**\
 Je T'aime Seigneur, et j'élève ma voix\
@@ -3550,6 +3938,8 @@ Let it be a sweet, sweet sound in Your ear
 ## Je T'exalte
 
 ID : C0699
+
+*Titre English : I exalt Thee*
 
 **Français**\
 Ô Seigneur, Tu règnes sur toute la Terre\
@@ -3579,6 +3969,8 @@ Thou art worthy o Lord
 
 ID : C0700
 
+*Titre English : I will bless You Lord*
+
 **Français**\
 Je Te bénirai, mon Dieu (2x)\
 Et mon âme crie à Toi, Seigneur\
@@ -3592,6 +3984,8 @@ I will bless You Lord
 ## Je Te donne mon cœur
 
 ID : C0702
+
+*Titre English : Lord I give my heart*
 
 **Français**\
 Je Te donne mon cœur\
@@ -3613,6 +4007,8 @@ Lord, have Your way in me
 
 ID : C0711
 
+*Titre English : I'm gonna walk in Heaven one day*
+
 **Français**\
 Je vais marcher au ciel un jour (4x)\
 Je vais chanter au ciel un jour (4x)\
@@ -3626,6 +4022,8 @@ I'm gonna see my Jesus one day (4x)
 ## Je veux cette bénédiction
 
 ID : C0713
+
+*Titre English : I want that kind of blessing*
 
 **Français**\
 1\. Quand Jacob rencontra le Seigneur cette nuit-là\
@@ -3670,6 +4068,8 @@ And then He’ll send the blessing.
 
 ID : C0724
 
+*Titre English : I don't mind waiting on the Lord*
+
 **Français**\
 Je veux m'attendre (3x) au Seigneur\
 Je veux m'attendre (3x) au Seigneur
@@ -3681,6 +4081,8 @@ I don't mind waiting (3x) on the Lord
 ## Je vois un nuage
 
 ID : C0733
+
+*Titre English : I see a cloud like a man’s hand*
 
 **Français**\
 1\. Dans un temps de sécheresse\
@@ -3759,6 +4161,8 @@ You are more than enough for me
 
 ID : C0739
 
+*Titre Espagnol : Jerusalén, qué bonita eres*
+
 **Français**\
 Jérusalem, comme tu es belle\
 Avec tes rues d'or, mer de cristal\
@@ -3784,6 +4188,8 @@ Calles de oro, mar de cristal
 ## Jésus brise toutes les chaînes
 
 ID : C0746
+
+*Titre English : Jesus breaks every fetter*
 
 **Français**\
 Jésus brise toutes les chaînes (3x)\
@@ -3819,6 +4225,8 @@ For He sets me free
 
 ID : C0754
 
+*Titre English : Jesus on the inside*
+
 **Français**\
 { Jésus est à l'intérieur\
 Se reflétant vers l'extérieur\
@@ -3835,6 +4243,8 @@ Oh what a change in my life
 
 ID : C0770
 
+*Titre English : Jesus is here right now*
+
 **Français**\
 Jésus est là maintenant (2x)\
 Il est là pour nous bénir\
@@ -3850,6 +4260,8 @@ Oooo Jesus is here right now
 ## Jésus est le grand vainqueur
 
 ID : C0759
+
+*Titre English : Jesus is the winner one*
 
 **Français**\
 Jésus est le grand vainqueur\
@@ -3879,6 +4291,10 @@ Satan is the loser one…
 
 ID : C0763
 
+*Titre English : Jesus is mine*
+
+*Titre Hindi : Yishu mera hai*
+
 **Français**\
 Mien mien mien, Jésus est mien (2x)\
 Jésus est mon Sauveur tous les jours\
@@ -3898,6 +4314,8 @@ Mera mera mera, Yishu mera hai
 
 ID : C0767
 
+*Titre English : Jesus is alive*
+
 **Français**\
 Jésus est vivant (2x)\
 Le péché et la mort sont vaincus\
@@ -3911,6 +4329,8 @@ For Jesus is alive
 ## Jésus le plus beau Nom qui soit
 
 ID : C0761
+
+*Titre English : Jesus is the sweetest name I know*
 
 **Français**\
 Jésus est le plus beau Nom qui soit\
@@ -3939,6 +4359,8 @@ Jesus Lord to me
 
 ID : C0791
 
+*Titre English : Jesus paid it all*
+
 **Français**\
 Jésus paya tout, et je lui dois tout\
 De mes péchés cramoisis\
@@ -3952,6 +4374,8 @@ He washed it white as snow
 ## Jésus prit mes péchés
 
 ID : C0792
+
+*Titre English : Jesus took my burdens*
 
 **Français**\
 Jésus prit mes péchés\
@@ -3970,6 +4394,8 @@ All my sins and burdens, He rolled them in the sea
 ## Jésus se tient près de toi
 
 ID : C0796
+
+*Titre English : Jesus on the main line*
 
 **Français**\
 Jésus se tient près de toi, dis-Lui ce que tu veux (3x)\
@@ -3992,6 +4418,8 @@ If you want your adoption...
 ## Jésus sois Seigneur de tout
 
 ID : C0798
+
+*Titre English : Jesus be the Lord of all*
 
 **Français**\
 Jésus sois Seigneur de tous (3x)\
@@ -4021,6 +4449,8 @@ Roll, Jordan roll
 ## Jusqu'au bout
 
 ID : C0809
+
+*Titre English : All the way*
 
 **Français**\
 Jusqu'au bout, j'irai jusqu'au bout (2x)\
@@ -4055,6 +4485,8 @@ Give me power every hour to be true
 
 ID : C0814
 
+*Titre Français : Savez-vous*
+
 **Français**\
 Savez-vous, savez-vous, vous êtes le temple (3x)\
 Vous êtes le temple du Saint-Esprit
@@ -4085,6 +4517,8 @@ Receive the fullness of the Holy Ghost
 
 ID : C0819
 
+*Titre English : The love of Jesus is so wonderful*
+
 **Français**\
 L'amour de Jésus est si merveilleux (3x)\
 Oh quel amour
@@ -4107,6 +4541,8 @@ So wonderful love
 
 ID : C0820
 
+*Titre English : Your grace and mercy, brought me through*
+
 **Français**\
 L'amour et la grâce m'ont libéré\
 Et je vis cet instant grâce à Ton Nom\
@@ -4122,6 +4558,8 @@ Your grace and mercy, brought me through
 ## L'un d'entre eux
 
 ID : C0826
+
+*Titre English : One of them, one of them*
 
 **Français**\
 1\. Hissés dans la chambre haute\
@@ -4164,6 +4602,8 @@ I shall be changed...
 
 ID : C0836
 
+*Titre English : The cloud of glory is moving*
+
 **Français**\
 { La nuée de gloire avance\
 Avance avec elle, avance avec elle } (2x)
@@ -4189,6 +4629,8 @@ Move with the cloud, move with the cloud
 ## La victoire est mienne
 
 ID : C0846
+
+*Titre English : Victory is mine*
 
 **Français**\
 1\. À mon réveil ce matin\
@@ -4236,6 +4678,8 @@ Happiness today is mine
 ## Laisse qu'il pleuve
 
 ID : C0853
+
+*Titre English : Let it rain*
 
 **Français**\
 Laisse qu'il pleuve (2x)\
@@ -4305,6 +4749,8 @@ Le Seigneur a fait pour nous de grandes choses } (2x)
 
 ID : C0881
 
+*Titre English : The wind is blowing again*
+
 **Français**\
 Le vent souffle à nouveau (4x)\
 Tout comme au jour de la Pentecôte\
@@ -4345,6 +4791,8 @@ Leaning on the everlasting arms
 
 ID : C0886
 
+*Titre English : The windows of heaven are open*
+
 **Français**\
 Les écluses du ciel sont ouvertes\
 Les bénédictions pleuvent ce soir\
@@ -4372,6 +4820,8 @@ And that's why I'm happy tonight
 ## Let the death angel pass
 
 ID : C0897
+
+*Titre Français : L'ange de la mort passe*
 
 **Français**\
 1\. Dieu parla à Moïse, lui donna un message\
@@ -4431,9 +4881,21 @@ If you want your loved ones saved, you better get them in now
 
 Refrain (2x)
 
+## Lord, I hunger and thirst
+
+ID : C0909
+
+**English**\
+Lord, I hunger and thirst for Your righteousness\
+Father come and fill me once again\
+Lord, I hunger and thirst for Your righteousness\
+Fill me with Your oil and Your wine
+
 ## Mon Dieu est un Dieu Puissant
 
 ID : C0121
+
+*Titre English : Our God is an awesome God*
 
 **Français**\
 Mon Dieu est un Dieu puissant\
@@ -4451,6 +4913,8 @@ Our God is an awesome God
 
 ID : C0240
 
+*Titre English : My God can do anything*
+
 **Français**\
 Mon Dieu peut faire toutes choses\
 Toutes choses, toutes choses\
@@ -4467,9 +4931,21 @@ He's the Alpha, the Omega\
 The Beginning and the End\
 My God can do anything for me
 
+## More than ever before
+
+ID : C0179
+
+**English**\
+More than ever before, Lord I love You\
+More than ever before, Lord I need You\
+More than ever before, I want to tell You\
+I love You now, more than ever before
+
 ## Nous Te bénissons Dieu Tout-Puissant
 
 ID : C0068
+
+*Titre English : Blessed be the Lord God Almighty*
 
 **Français**\
 Seigneur, notre Dieu, tu es glorieux.\
@@ -4498,6 +4974,8 @@ Who reigns forevermore
 ## Oh Comme je L'aime
 
 ID : C0253
+
+*Titre English : O how I love Him*
 
 **Français**\
 Quittant Son trône de gloire\
@@ -4537,6 +5015,8 @@ And all God’s fulness dwelleth in Him
 
 ID : C0309
 
+*Titre English : Father, make us one*
+
 **Français**\
 Père, unis-nous (2x)\
 Que le monde sache que Tu es venu\
@@ -4575,6 +5055,8 @@ Un parfum pour toi, Seigneur, alléluia !
 
 ID : C0311
 
+*Titre English : Fill me now*
+
 **Français**\
 Remplis-moi (2x)\
 Jésus viens et remplis-moi\
@@ -4587,9 +5069,21 @@ Jesus come and fill me now\
 Fill me with Thy hallowed presence\
 Come, O come and fill me now
 
+## Shut in with God
+
+ID : C0277
+
+**English**\
+Shut in with God in that secret place\
+There in the Spirit beholding His face\
+Gaining new power to run in the race\
+O I love to be shut in with God
+
 ## Tiens l'immuable main de Dieu
 
 ID : C0388
+
+*Titre English : Hold to God’s unchanging hand*
 
 **Français**\
 1\. Le temps est plein de transitions\
@@ -4626,6 +5120,8 @@ They will never pass away.
 ## Tire-moi plus près
 
 ID : C0047
+
+*Titre English : Draw me nearer, nearer blessed Lord*
 
 **Français**\
 1\. À Toi j'appartiens\
@@ -4668,6 +5164,8 @@ And my will be lost in Thine
 ## Tu es merveilleux
 
 ID : C0497
+
+*Titre English : Lord You're beautiful*
 
 **Français**\
 Tu es merveilleux\
